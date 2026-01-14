@@ -2,7 +2,7 @@ import express from "express";
 
 import {
   getAllProducts,
-  getProductById,
+  getProductById, // just to save the time
   createProduct,
 } from "../controllers/product.controllers.js";
 
